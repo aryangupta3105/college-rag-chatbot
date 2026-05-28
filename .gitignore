@@ -1,0 +1,6 @@
+venv/
+db/
+**pycache**/
+*.pyc
+.env
+.streamlit/
